@@ -35,5 +35,9 @@
 	"mod.extendedlobby.name": "扩展大厅选项",
 	"mod.extendedlobby.description": "使用进阶的随机地图配置来增强游戏大厅功能：<br><br>• 模板选择<br>• 国际象棋计时器<br>• 巨大（H） / 超巨（XH） / 极巨（C） 的地图尺寸按钮<br>• 支持同步回合",
 	"mod.quick-exchange.name": "快速交换",
-	"mod.quick-exchange.description": "本模组增强了英雄交换窗口，新增按钮使交换操作更便捷。<br><br>添加：<br><br>• 交换所有生物按钮<br>• 交换所有宝物按钮<br>• 为每个生物提供单独的交换按钮"
+	"mod.quick-exchange.description": "本模组增强了英雄交换窗口，新增按钮使交换操作更便捷。<br><br>添加：<br><br>• 交换所有生物按钮<br>• 交换所有宝物按钮<br>• 为每个生物提供单独的交换按钮",
+	"vcmi.lobby.mapSize.G.help": "查看所有极巨地图",
+	"vcmi.lobby.mapSize.H.help": "查看所有巨大地图",
+	"vcmi.lobby.mapSize.XH.help": "查看所有超巨地图",
+	"vcmi.lobby.randomSize.G.help": "生成极巨地图"
 }
