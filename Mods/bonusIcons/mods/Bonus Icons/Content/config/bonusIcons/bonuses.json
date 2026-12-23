@@ -53,7 +53,7 @@
 		}
 	},
 
-	"BATTLE_EVENT_TRIGGER" : {
+	"core:BATTLE_EVENT_TRIGGER" : {
 		"graphics" : {
 			"subtypeIcons" : {
 				"script.deathStare" : "zvs/Lib1.res/E_DEATH",
