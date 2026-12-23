@@ -53,21 +53,22 @@
 		}
 	},
 
-	"core:BATTLE_EVENT_TRIGGER" : {
-		"graphics" : {
-			"subtypeIcons" : {
-				"script.deathStare" : "zvs/Lib1.res/E_DEATH",
-				"script.destruction" : "zvs/Lib1.res/DESTROYER",
-				"script.enchanted" : "zvs/Lib1.res/E_BLESS",
-				"script.fireShield" : "zvs/Lib1.res/FireShield",
-				"script.lifeDrain" : "zvs/Lib1.res/DrainLife",
-				"script.rebirth" : "zvs/Lib1.res/E_REBIRTH",
-				"script.soulSteal" : "zvs/Lib1.res/E_SUMMON2",
-				"script.summonGuardians" : "zvs/Lib1.res/SUMMONGUARDS",
-				"script.transmutation" : "zvs/Lib1.res/E_SGTYPE"
-			}
-		}
-	},
+	// FIXME: Restore these icons once core defines BATTLE_EVENT_TRIGGER in its bonus JSON.
+	// "core:BATTLE_EVENT_TRIGGER" : {
+	// 	"graphics" : {
+	// 		"subtypeIcons" : {
+	// 			"script.deathStare" : "zvs/Lib1.res/E_DEATH",
+	// 			"script.destruction" : "zvs/Lib1.res/DESTROYER",
+	// 			"script.enchanted" : "zvs/Lib1.res/E_BLESS",
+	// 			"script.fireShield" : "zvs/Lib1.res/FireShield",
+	// 			"script.lifeDrain" : "zvs/Lib1.res/DrainLife",
+	// 			"script.rebirth" : "zvs/Lib1.res/E_REBIRTH",
+	// 			"script.soulSteal" : "zvs/Lib1.res/E_SUMMON2",
+	// 			"script.summonGuardians" : "zvs/Lib1.res/SUMMONGUARDS",
+	// 			"script.transmutation" : "zvs/Lib1.res/E_SGTYPE"
+	// 		}
+	// 	}
+	// },
 
 	"core:DEFENSIVE_STANCE" : {
 		"graphics" : {
