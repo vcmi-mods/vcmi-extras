@@ -1,1 +1,11 @@
-{}
+{
+    "creatures.core.ammoCart.bonus.inactive": "{Неактыўны}\nВазок з баявымі прыпасамі выключаны з чаргі хадоў, ягоны эфект дзейнічае пасіўна.",
+    "creatures.core.ammoCart.bonus.siegeWeapon": "{Вазок з баявымі прыпасамі}\nЗабяспечвае неабмежаваную колькасць стрэлаў для стралкоў, пакуль не знішчаны.",
+    "creatures.core.ballista.bonus.siegeWeapon": "{Баліста}\nКідальная машына, якая страляе па варожых атрадах.",
+    "creatures.core.catapult.bonus.siegeWeapon": "{Катапульта}\nБаявая машына для атакі і разбурэння сцен, брамы і вежаў.",
+    "creatures.core.firstAidTent.bonus.heals": "{Шацёр першай помачы}\nАднаўляе частку ачкоў здароўя верхняй істоце саюзнага атрада.",
+    "creatures.core.firstAidTent.bonus.siegeWeapon": "{Шацёр першай помачы}\nБаявая машына, якая ходзіць апошняй у раўндзе бою.",
+    "creatures.core.halfling.bonus.lucky": "{Станоўчая ўдача}\nУдача паўросліка не можа апусціцца ніжэй за +1.",
+    "creatures.core.minotaur.bonus.fearless": "{Станоўчая мараль}\nМараль мінатаўра не можа апусціцца ніжэй за +1.",
+    "creatures.core.minotaurKing.bonus.fearless": "{Станоўчая мараль}\nМараль цара мінатаўраў не можа апусціцца ніжэй за +1."
+}
